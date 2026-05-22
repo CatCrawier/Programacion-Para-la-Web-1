@@ -1,0 +1,2 @@
+export const URL_SUPABASE = 'https://pttwrjcacgxgqezbgpqi.supabase.co';
+export const CLAVE_SUPABASE = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB0dHdyamNhY2d4Z3FlemJncHFpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgwMDQxNjIsImV4cCI6MjA5MzU4MDE2Mn0._PcI3lZHtWpAWHRVcHJjNttcmteOVRWw33SEEmiOjMo';
